@@ -1,0 +1,4 @@
+,value
+test_sample_silhouette,0.6163764026974716
+test_davies_bouldin,0.5673948364076741
+test_calinski_harabasz,29697.351383427384

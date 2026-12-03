@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.848
+Model:                            OLS   Adj. R-squared:                  0.848
+Method:                 Least Squares   F-statistic:                 5.773e+04
+Date:                Thu, 03 Dec 2026   Prob (F-statistic):               0.00
+Time:                        15:00:51   Log-Likelihood:            -2.8300e+05
+No. Observations:               32253   AIC:                         5.660e+05
+Df Residuals:                   32251   BIC:                         5.660e+05
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const      -2273.9034     20.421   -111.349      0.000   -2313.929   -2233.878
+x1          7791.7621     32.430    240.267      0.000    7728.201    7855.323
+==============================================================================
+Omnibus:                     8512.921   Durbin-Watson:                   1.992
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            90631.689
+Skew:                           0.964   Prob(JB):                         0.00
+Kurtosis:                      10.983   Cond. No.                         3.65
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)

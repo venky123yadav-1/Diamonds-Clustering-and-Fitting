@@ -1,0 +1,8 @@
+,Count
+Original rows,53940
+Missing or non-finite rows removed,0
+Invalid category rows removed,0
+Repeated profiles removed,146
+Non-positive measurement rows removed,19
+Inconsistent depth rows removed,19
+Cleaned rows,53756
